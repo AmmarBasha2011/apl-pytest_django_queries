@@ -1,0 +1,20 @@
+{
+  "name": "pytest_django_queries",
+  "package": "pytest-django-queries",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_django_queries للغة APL",
+  "description": "مكتبة pytest_django_queries للغة APL. كلمات عربية للغة APL تلف حزمة pytest_django_queries.",
+  "entry": "pytest_django_queries_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-django-queries"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_django_queries"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_django_queries"
+}
