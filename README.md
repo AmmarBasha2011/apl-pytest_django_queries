@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة pytest_django_queries للغة APL
 
 مكتبة pytest_django_queries للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_django_queries`.
